@@ -1,0 +1,29 @@
+Package: MyPISA4U
+Type: Package
+Title: Descriptive Statistics and Visualizations for PISA Student Data
+Version: 0.0.9
+Authors@R: c(person('Anastassios', 'Emvalotis', email = 'aemvalot@uoi.gr', role = c('aut', 'cre')),
+  person('Dimitra', 'Tatsi', email = 'dimitratatsi1@gmail.com', role = c('aut')))
+Description: Provides functions for descriptive statistics and visualizations for PISA student data for the 2015, 2018, and 2022 cycles only.
+License: All rights reserved
+Encoding: UTF-8
+URL: https://pisa4u.gr/ext-files/pack/variable_viewer_with_country.html
+Funding: Η εφαρμογή δημιουργήθηκε στο πλαίσιο του Έργου “Δημιουργία
+        Ερευνητικών Υποδομών, Επεξεργασία Ερευνητικού Υλικού και
+        Επικοινωνία Αποτελεσμάτων Διεθνών Εκπαιδευτικών Ερευνών” με
+        Επιστημονικό Υπεύθυνο τον Καθηγητή του Πανεπιστημίου Ιωαννίνων
+        Αναστάσιο Εμβαλωτή. Χρηματοδοτήθηκε βάσει της Προγραμματικής
+        Σύμβασης μεταξύ του Υπουργείου Παιδείας, Θρησκευμάτων και
+        Αθλητισμού και του Πανεπιστημίου Ιωαννίνων και χρηματοδοτήθηκε
+        μέσω του Τομεακού Προγράμματος Ανάπτυξης 2021-2025 του
+        Υπουργείου Παιδείας, Θρησκευμάτων και Αθλητισμού στο πλαίσιο
+        του Εθνικού Προγράμματος Ανάπτυξης 2021-2025.
+LazyData: true
+Imports: tidyverse, survey, grid, gtable, gridExtra, readxl, glue,
+        stringr, writexl, openxlsx, ggplot2, ggtext, tidyr, esquisse,
+        haven, plotly
+RoxygenNote: 7.2.3
+Author: Anastassios Emvalotis [aut, cre],
+  Dimitra Tatsi [aut]
+Maintainer: Anastassios Emvalotis <aemvalot@uoi.gr>
+Built: R 4.5.1; ; 2026-03-07 11:05:06 UTC; windows
