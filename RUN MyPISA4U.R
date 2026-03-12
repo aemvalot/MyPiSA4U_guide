@@ -19,11 +19,11 @@ mypisa_describe(
 # 2) Περιγραφικά, μία χώρα, κατηγορική μεταβλητή
 mypisa_describe(
   countries = c("GRC"),
-  vrl = list("2015"="LANGN", "2018"="LANGN", "2022"="LANGN"),
+  vrl = list("2015"="ST034Q01TA", "2018"="ST034Q01TA", "2022"="ST034Q01TA"),
   var_type = "Categorical",
   lang = "el",                
   export_excel = TRUE,
-  file_path = "C:/Users/steve/Downloads/ST184Q01HA.xlsx"    # προσθήκη διαδρομής αποθήκευσης αρχείου excel
+  file_path = "C:/Users/User/Downloads/ST184Q01HA.xlsx"    # προσθήκη διαδρομής αποθήκευσης αρχείου excel
 )
 
 # 3) Γράφημα, πολλές χώρες, ποσοτική μεταβλητή
@@ -42,9 +42,9 @@ mypisa_plot(
 
 # 4) Γράφημα, πολλές χώρες, κατηγορική μεταβλητή
 mypisa_plot(
-  countries = c("GRC", "PRT", "IRL"),
+  countries = c("GRC", "PRT"),
   vrl = list(
-    "2015" = "COGN_F",
+    "2015" = "ST034Q01TA",
     "2018" = "ST034Q01TA",
     "2022" = "ST034Q01TA"
   ),
